@@ -1,10 +1,10 @@
 * BMP.gzip: uncompressed BMP + gzip -9
 * BMP.7z: uncompressed BMP + 7-zip ultra
-* XOR+CEC: XOR transform, CEC output
-* Alpha: Predictive encoding outputting a difference, RLE + arithmetic coding output
-* Bravo: Predictive encoding outputting via XOR, RLE + arithmetic coding output
-* Delta: Predictive encoding outputting via XOR, improved RLE + arithmetic coding output
-* Pred+CEC: Predictive transform outputting via XOR, CEC output
+* XOR+CEC: XOR transform, CEC output (`TimwiCecXor`)
+* Alpha: Predictive encoding outputting a difference, RLE + arithmetic coding output (`I4cAlpha`)
+* Bravo: Predictive encoding outputting via XOR, RLE + arithmetic coding output (`I4cBravo`)
+* Delta: Predictive encoding outputting via XOR, improved RLE + arithmetic coding output (`I4cDelta`)
+* Pred+CEC: Predictive transform outputting via XOR, CEC output (`TimwiCecPredictive`)
 
 | Encoder | Total | PNG improvement |
 | --- | --- | --- | --- |
