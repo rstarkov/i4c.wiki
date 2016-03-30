@@ -5,6 +5,7 @@
 * Bravo: Predictive encoding outputting via XOR, RLE + arithmetic coding output (`I4cBravo`)
 * Delta: Predictive encoding outputting via XOR, improved RLE + arithmetic coding output (`I4cDelta`)
 * Pred+CEC: Predictive transform outputting via XOR, CEC output (`TimwiCecPredictive`)
+* Foxtrot: Tuned prediction + advanced hash table for past pixels, CEC output (`I4cFoxtrot`)
 
 | Encoder | Total | PNG improvement |
 | --- | --- | --- | --- |
@@ -16,6 +17,7 @@
 | Bravo | 178,142 | 1.67x |
 | Delta | 175,259 | 1.70x |
 | Pred+CEC | 148,438 | 2.00x |
+| Foxtrot | 122,823 | 2.42x |
 
 | Encoder | scr0 | scr1 | scr2 | scr3 | scr4 | scr5 | scr6 | scr7 | scr8 | scr9 | scrA |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -27,3 +29,4 @@
 | Bravo | 14,525 | 11,867 | 20,796 | 12,036 | 15,533 | 19,843 | 14,935 | 20,649 | 18,469 | 1,045 | 28,444 |
 | Delta | 14,532 | 11,498 | 20,579 | 11,659 | 15,108 | 19,612 | 14,608 | 20,499 | 18,185 | 304 | 28,675
 | Pred+CEC | 11,326 | 10,335 | 17,868 | 10,184 | 12,762 | 17,165 | 12,931 | 16,961 | 15,457 | 123 | 23,326 |
+| Foxtrot | 10,414 | 7,737 | 14,958 | 7,759 | 9,077 | 14,061 | 10,415 | 14,675 | 12,591 | 126 | 21,010 |
