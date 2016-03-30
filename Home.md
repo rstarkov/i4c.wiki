@@ -5,7 +5,7 @@
 * Bravo: Predictive encoding outputting via XOR, RLE + arithmetic coding output (`I4cBravo`)
 * Delta: Predictive encoding outputting via XOR, improved RLE + arithmetic coding output (`I4cDelta`)
 * Pred+CEC: Predictive transform outputting via XOR, CEC output (`TimwiCecPredictive`)
-* Foxtrot: Tuned prediction + advanced hash table for past pixels, CEC output (`I4cFoxtrot`)
+* Foxtrot: Weighted prediction + advanced hash table for past pixels, CEC output (`I4cFoxtrot`)
 
 | Encoder | Total | PNG improvement |
 | --- | --- | --- | --- |
